@@ -28,15 +28,6 @@ Vagrant.configure("2") do |config|
         pip3 install -r /vagrant/requirements.txt
     fi
 
-    # --- Requirement: Ansible Provision User ---
-    # Create the ansible_provision user with specified credentials
-    if ! id "ansible_provision" &>/dev/null; then
-        echo "Creating ansible_provision user..."
-        useradd -m -s /bin/bash ansible_provision
-        echo "ansible_provision:Granite1Pecan2Snore" | chpasswd
-        usermod -aG sudo ansible_provision
-        # Grant passwordless sudo for convenience in automation
-        echo "ansible_provision ALL=(ALL) NOPASSWD:ALL" > /etc/sudoers.d/ansible_provision
-    fi
+
   SHELL
 end

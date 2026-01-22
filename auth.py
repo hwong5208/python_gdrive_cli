@@ -46,8 +46,30 @@ def _run_login_flow(credentials_path):
             "from Google Cloud Console and rename it to 'credentials.json'."
         )
     
-    print("Launching browser for authentication...")
-    # Use InstalledAppFlow to launch local server for authorization
+    print("Authentication required. Using console-based flow for headless environments.")
+    
     flow = InstalledAppFlow.from_client_secrets_file(credentials_path, SCOPES)
-    # port=0 means automatically select an available port
-    return flow.run_local_server(port=0)
+    
+    # Using OOB flow for headless auth
+    flow.redirect_uri = 'urn:ietf:wg:oauth:2.0:oob'
+
+    auth_url, _ = flow.authorization_url(prompt='consent')
+
+    print("\n" + "="*80)
+    print("1. Visit this URL in your browser to authorize the application:")
+    print(f"\n{auth_url}\n")
+    print("2. After authorizing, copy the verification code provided by Google.")
+    print("3. Paste the code below.")
+    print("="*80 + "\n")
+
+    code = input("Enter the authorization code: ").strip()
+    
+    try:
+        flow.fetch_token(code=code)
+    except Exception as e:
+        # Fallback suggestion if OOB fails (e.g., if client ID is strictly web/desktop without OOB)
+        print(f"\nError fetching token: {e}")
+        print("Note: If you receive a 'redirect_uri_mismatch' error, ensure your OAuth Client ID is type 'Desktop App'.")
+        raise
+
+    return flow.credentials
