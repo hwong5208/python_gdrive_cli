@@ -33,3 +33,7 @@ client_secret_*.json
 # OS specific files
 .DS_Store
 Thumbs.db
+
+# Vagrant
+.vagrant/
+*.txt
