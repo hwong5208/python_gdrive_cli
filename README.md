@@ -97,13 +97,22 @@ Upload `test.txt` to a specific folder. The CLI will automatically create folder
 python3 google_drive_upload.py --source-file test.txt --destination-path "Headless/Test"
 ```
 
-## Headless / Server Environment
+## Headless / Server Environment (Authentication)
 
-**CRITICAL**: You cannot launch a browser on a headless server (like Ubuntu Server).
+The application supports a **Console-Based Authentication Flow** designed specifically for headless servers (like Ubuntu Server) where no browser is available.
 
-1.  **Run Locally First**: Run the script once on your local machine (Windows/Mac) with `credentials.json`.
-2.  **Generate Token**: This will open a browser and generate `token.json` after login.
-3.  **Deploy**: Copy `token.json` along with the code to your specific server. The script will use this token to run without a browser.
+1.  **Run the Script**: Execute the command on the server.
+    ```bash
+    python3 google_drive_upload.py ...
+    ```
+2.  **Follow the Prompt**: The script will detect it cannot open a browser and will print a URL.
+3.  **Authorize**:
+    *   Copy the URL to a browser on your local machine (laptop/desktop).
+    *   Log in and approve the app.
+    *   Copy the **verification code** provided by Google.
+4.  **Complete Login**: Paste the code back into the server terminal. The script will save the session to `token.json`.
+
+*(Alternative: You can still generate `token.json` locally and copy it to the server if you prefer, but the console flow above is recommended).*
 
 ## Validation & Testing
 
