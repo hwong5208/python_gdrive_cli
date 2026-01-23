@@ -1,6 +1,19 @@
-vagrant@ubuntu-jammy:/vagrant$ python3 google_drive_upload.py --source-file test.txt --destination-path "Headless/Test"
-/usr/local/lib/python3.10/dist-packages/google/api_core/_python_version_support.py:275: FutureWarning: You are using a Python version (3.10.12) which Google will stop supporting in new r
-releases of google.api_core once it reaches its end of life (2026-10-04). Please upgrade to the latest Python version, or at least Python 3.11, to continue receiving updates for google.papi_core past that date.
+# Validation Report
+
+**Date:** 2026-01-22
+
+## 1. Visual Verification
+
+### Google Drive
+Below is a screenshot of the Google Drive to confirm the file has been uploaded successfully.
+
+![Screenshot of Google Drive 1](docs/headless_proof1.JPG)
+![Screenshot of Google Drive 2](docs/headless_proof2.JPG)
+
+
+## 2. Python script Execution Log
+
+/usr/local/lib/python3.10/dist-packages/google/api_core/_python_version_support.py:275: FutureWarning: You are using a Python version (3.10.12) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2026-10-04). Please upgrade to the latest Python version, or at least Python 3.11, to continue receiving updates for google.papi_core past that date.
   warnings.warn(message, FutureWarning)
 Authentication required. Using console-based flow for headless environments.
 

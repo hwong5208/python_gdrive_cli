@@ -81,15 +81,20 @@ Before using the tool, you must set up a project in Google Cloud to get your `cr
 ## Usage
 
 ### Basic Upload
-Upload `my_document.pdf` to the root of Google Drive:
+First, create a dummy file:
 ```bash
-python3 google_drive_upload.py --source-file my_document.pdf
+echo "Hello World" > test.txt
+```
+
+Upload `test.txt` to the root of Google Drive:
+```bash
+python3 google_drive_upload.py --source-file test.txt
 ```
 
 ### Upload to Specific Path
-Upload `backup.zip` to a deep directory structure. The CLI will automatically create folders `ServerBackups`, `2023`, and `January` if they don't exist.
+Upload `test.txt` to a specific folder. The CLI will automatically create folders `Headless` and `Test` if they don't exist.
 ```bash
-python3 google_drive_upload.py --source-file backup.zip --destination-path "ServerBackups/2023/January"
+python3 google_drive_upload.py --source-file test.txt --destination-path "Headless/Test"
 ```
 
 ## Headless / Server Environment
@@ -120,5 +125,9 @@ This repository includes a `Vagrantfile` to test the application in a pristine U
     ```bash
     # Ensure token.json is present in /vagrant (synced folder)
     cd /vagrant
-    python3 google_drive_upload.py --source-file test.txt --destination-path "Vagrant/Test"
+    
+    # Create the test file
+    echo "Hello Headless World" > test.txt
+    
+    python3 google_drive_upload.py --source-file test.txt --destination-path "Headless/Test"
     ```
