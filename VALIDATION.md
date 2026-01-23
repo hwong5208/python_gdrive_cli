@@ -29,8 +29,13 @@ https://accounts.google.com/o/oauth2/auth?XXXXXXXXXXX
 Enter the authorization code: XXXXXXXXXXXXXX
 
 Resolving remote path: 'Headless/Test'...
+
 Created folder: Headless (ID: 1JuYh2xaRkfXmrth2T2jIuVMSPNM8y2S9)
+
 Created folder: Test (ID: 1LijX4aXupnpg6kUCIgFThUzBahbpQxno)
+
 Uploading 'test.txt' to folder ID '1LijX4aXupnpg6kUCIgFThUzBahbpQxno'...
+
 Success! File ID: 1UOzL98l-3P9ZM8zsmiWt3XhtykxuZwXR
+
 vagrant@ubuntu-jammy:/vagrant$ 
