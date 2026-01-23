@@ -52,7 +52,7 @@ graph TD
 -   A Google Cloud Project with the **Google Drive API** enabled.
 -   An **OAuth 2.0 Client ID** (JSON file) downloaded from the Google Cloud Console.
 
-## Setup & installation
+## Setup & Installation
 
 ### 1. Project Setup
 Clone or extract the project archive, then install dependencies:
@@ -132,7 +132,7 @@ This repository includes a `Vagrantfile` to test the application in a pristine U
 
 3.  **Test Upload**:
     ```bash
-    # Ensure token.json is present in /vagrant (synced folder)
+    # Follow the authentication link if prompted (token.json will be generated)
     cd /vagrant
     
     # Create the test file
