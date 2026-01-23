@@ -20,13 +20,13 @@ Authentication required. Using console-based flow for headless environments.
 ================================================================================
 1. Visit this URL in your browser to authorize the application:
 
-https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=451806558791-l95ic6cc8pg0k99ndvvcf0vninh793ho.apps.googleusercontent.com&redirect_uri=urn%3Aietf%3Awg%3Aoauth%3A2.00%3Aoob&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive.file&state=VbESiIG2A4GrgFwCb6jxHbN7yB3zPb&prompt=consent&access_type=offline
+https://accounts.google.com/o/oauth2/auth?XXXXXXXXXXX
 
 2. After authorizing, copy the verification code provided by Google.
 3. Paste the code below.
 ================================================================================
 
-Enter the authorization code: 4/1ASc3gC0lcZxipr4pqYg0oVXb604BqjWSh1P8SAfDh6mMm1Y-G7ZL9yE1lhM
+Enter the authorization code: XXXXXXXXXXXXXX
 Resolving remote path: 'Headless/Test'...
 Created folder: Headless (ID: 1JuYh2xaRkfXmrth2T2jIuVMSPNM8y2S9)
 Created folder: Test (ID: 1LijX4aXupnpg6kUCIgFThUzBahbpQxno)
