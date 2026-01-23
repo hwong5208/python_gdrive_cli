@@ -5,7 +5,6 @@
 ## 1. Visual Verification
 
 ### Google Drive
-Below is a screenshot of the Google Drive to confirm the file has been uploaded successfully.
 **1. Folder Structure Created:**
 ![Screenshot of Google Drive 1](docs/headless_proof1.JPG)
 **2. File Uploaded Successfully:**
